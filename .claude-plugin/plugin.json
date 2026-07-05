@@ -1,0 +1,6 @@
+{
+  "name": "meta4",
+  "description": "Meta-frame router for human-LLM knowledge work: split an idea across four frames (mycelial, navigational, crystalline, dialogic) to see its shape.",
+  "version": "0.1.0",
+  "author": { "name": "eighteyes" }
+}
